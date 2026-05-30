@@ -1,0 +1,12 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 200 entries, 0 to 199
+Data columns (total 5 columns):
+ #   Column      Non-Null Count  Dtype  
+---  ------      --------------  -----  
+ 0   Unnamed: 0  200 non-null    int64  
+ 1   TV          200 non-null    float64
+ 2   Radio       200 non-null    float64
+ 3   Newspaper   200 non-null    float64
+ 4   Sales       200 non-null    float64
+dtypes: float64(4), int64(1)
+memory usage: 7.9 KB

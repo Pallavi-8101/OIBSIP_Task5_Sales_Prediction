@@ -1,0 +1,8 @@
+
+Sample Input:
+TV = 230.1
+Radio = 37.8
+Newspaper = 69.2
+
+Predicted Sales:
+20.613971470156297
